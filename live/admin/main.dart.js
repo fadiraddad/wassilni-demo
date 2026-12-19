@@ -117808,7 +117808,7 @@ $0(){var s=0,r=A.u(t.Vy),q,p=this,o,n
 var $async$$0=A.v(function(a,b){if(a===1)return A.q(b,r)
 for(;;)switch(s){case 0:n=J
 s=3
-return A.m(p.a.r.cZ("stores").lz("*, store_categories(slug), store_service_areas(area_id), store_category_links(category_id)").ff("is_archived",!1).q6("name"),$async$$0)
+return A.m(p.a.r.cZ("stores").lz("*, store_categories!stores_category_id_fkey(slug), store_service_areas(area_id), store_category_links(category_id)").ff("is_archived",!1).q6("name"),$async$$0)
 case 3:o=n.cW(b,new A.aAX(),t.RE)
 o=A.S(o,o.$ti.i("ad.E"))
 q=o
